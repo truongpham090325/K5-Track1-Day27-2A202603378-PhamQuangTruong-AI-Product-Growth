@@ -114,6 +114,6 @@ Giờ tính từ lúc bắt đầu buổi. Giảng viên có thể xê dịch t�
 
 <!-- Viết ở Trạm 5, sau khi đã tô màu dashboard. Mỗi dòng một câu, có số. -->
 
-- Đèn bật trước: <!-- Điền: id và tên chỉ số, đang bao nhiêu, màu gì (XANH / VÀNG / ĐỎ / XÁM) -->
-- Luật chạy đầu tiên: <!-- Điền: "Luật N", vì số nào trong Khối 2 vượt ngưỡng nào -->
-- Tôi sẽ KHÔNG: <!-- Điền: việc bạn sẽ không làm dù đèn đỏ (vế KHÔNG THÌ của luật đó) -->
+- Đèn bật trước: L1 · Time-to-first-value (TTFV) hiện ở mức 41 ngày (trung vị 5 khách P1–P5; khách P6 đã 46 ngày chưa xong), đang màu ĐỎ.
+- Luật chạy đầu tiên: Luật 1 ⏹, vì 4 khách liên tiếp P3–P6 trong Khối 2 đều vượt ngưỡng Đỏ > 30 ngày (41, 52, 67 và 46 ngày chưa xong), đủ điều kiện tạm dừng nhận triển khai mới 2 tuần.
+- Tôi sẽ KHÔNG: Không giảm giá hợp đồng hay tặng thêm tháng miễn phí để xoa dịu khách trong khi nút cổ chai triển khai chưa được tháo gỡ.
