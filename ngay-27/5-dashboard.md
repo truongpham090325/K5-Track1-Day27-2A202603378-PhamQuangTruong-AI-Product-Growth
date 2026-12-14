@@ -16,12 +16,12 @@ Cách làm: [docs/07](../docs/07-tram-5-cong-va-dashboard.md). **Chỉ tô màu 
 | VẬN HÀNH | O1 | Tỷ lệ ghế đang dùng (Active Seat Ratio) | 44,2% (TB 6 khách: (71+64+55+38+22+15)÷6) | ≥ 65% / 45%–64,9% / < 45% | NGÀNH | G2 · trễ 8–16 tuần | ĐỎ |
 | VẬN HÀNH | O2 | Chi phí AI trên mỗi ghế đang dùng | Chưa có số thực tế tháng đầu trong Khối 2 | ≤ 22.000đ / 22.001–36.000đ / > 36.000đ | TỰ TÍNH | G1 · trễ 2–4 tuần | XÁM |
 | VẬN HÀNH | O3 | Giờ kỹ sư triển khai mỗi khách | Chưa có log giờ kỹ sư thực tế trong Khối 2 | ≤ 16 / 17–30 / > 30 giờ | TỰ TÍNH | G1 · trễ 4–6 tuần | XÁM |
-| KẾT QUẢ | G1 | Thời gian hoàn vốn CAC + triển khai | Chưa đủ số CAC, triển khai và AI thực tế của K1–K2 | ≤ 12 / 12,1–14 / > 14 tháng | TỰ TÍNH | — | XÁM |
+| KẾT QUẢ | G1 | Thời gian hoàn vốn CAC + triển khai | Chưa đủ số CAC, triển khai và AI thực tế của K1 (120 ghế) & K2 (40 ghế) | ≤ 12 / 12,1–14 / > 14 tháng | TỰ TÍNH | — | XÁM |
 | KẾT QUẢ | G2 | Biên lãi gộp thực tế (Gross Margin) | Chưa có hoá đơn AI thực tế tháng đầu trong Khối 2 | ≥ 75% / 70%–74,9% / < 70% | TỰ TÍNH · NGÀNH | — | XÁM |
 
 ## 5 luật (⏹ = luật ngừng)
 
-1. ⏹ NẾU L1 > 30 ngày TRONG 2 đợt khách mới liên tiếp (hoặc trên 3 khách ký gần nhất) VÀ mỗi đợt ≥ 2 doanh nghiệp THÌ tạm dừng mở thêm slot triển khai mới 2 tuần để CS Lead và Engineering Lead trực tiếp tháo nghẽn tích hợp và đào tạo 30 phút cho 3 khách chậm KHÔNG THÌ không giảm giá hợp đồng hay tặng thêm tháng miễn phí.
+1. ⏹ NẾU L1 > 30 ngày TRONG 3 khách triển khai liên tiếp gần nhất VÀ có ≥ 3 doanh nghiệp đang triển khai hoặc vừa hoàn tất pilot trong 60 ngày gần nhất THÌ tạm dừng mở thêm slot triển khai mới 2 tuần để CS Lead và Engineering Lead trực tiếp tháo nghẽn tích hợp và đào tạo 30 phút cho 3 khách chậm KHÔNG THÌ không giảm giá hợp đồng hay tặng thêm tháng miễn phí.
 2. ⏹ NẾU L2 < 22% TRONG 4 tuần liên tiếp VÀ có ≥ 6 doanh nghiệp kết thúc pilot trong 60 ngày gần nhất THÌ dừng mở pilot cho doanh nghiệp không có người duyệt ngân sách dự kickoff và phỏng vấn toàn bộ khách rớt pilot KHÔNG THÌ không giảm giá dưới 120.000đ/ghế/tháng hoặc kéo dài pilot miễn phí quá 14 ngày.
 3. NẾU O1 < 45% TRONG 3 tuần liên tiếp VÀ khách đã triển khai xong ≥ 30 ngày THÌ tổ chức đào tạo 30 phút cho trưởng phòng có tỷ lệ dùng thấp và bật nhắc biên bản mẫu qua email/Slack KHÔNG THÌ không chi thêm ngân sách bán hàng đẩy ký mới khi khách cũ bỏ trống hơn nửa số ghế.
 4. NẾU O2 > 36.000đ/ghế/tháng TRONG 2 tuần liên tiếp VÀ có ≥ 100 ghế đang dùng THÌ chuyển họp dưới 45 phút sang LLM nhẹ hơn, bật cache prompt hệ thống và giới hạn ghi âm tự động 120 phút/cuộc họp KHÔNG THÌ không tăng giá giữa kỳ hoặc tắt đột ngột tính năng tóm tắt lõi.

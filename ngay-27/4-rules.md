@@ -4,8 +4,8 @@ Cách làm: [docs/06](../docs/06-tram-4-luat.md). Khuôn: **NẾU** chỉ số v
 
 ## Luật 1 · L1 ⏹
 - NẾU: L1 (Time-to-first-value) > 30 ngày
-- TRONG: 2 đợt khách mới liên tiếp (hoặc trên 3 khách ký gần nhất)
-- VÀ: mỗi đợt có ≥ 2 doanh nghiệp ký hợp đồng mới
+- TRONG: 3 khách triển khai liên tiếp gần nhất
+- VÀ: có ≥ 3 doanh nghiệp đang triển khai hoặc vừa hoàn tất pilot trong 60 ngày gần nhất
 - THÌ: Tạm dừng mở thêm slot triển khai cho khách mới trong 2 tuần; CS Lead và Engineering Lead gọi trực tiếp cho champion của 3 khách bị chậm để hoàn tất tích hợp lịch họp/SSO và chạy buổi đào tạo 30 phút cho nhóm đầu tiên ngay sáng thứ Hai.
 - KHÔNG THÌ: Không giảm giá hợp đồng hay tặng thêm tháng miễn phí để xoa dịu khách trong khi nút cổ chai onboarding chưa được tháo gỡ.
 
